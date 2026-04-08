@@ -1,0 +1,13 @@
+[package]
+name = "proxy-and-load-balancer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.36", features = ["full"] }
+eframe = "0.26"
+egui = "0.26"
+
+[[bin]]
+name = "proxy-lb"
+path = "src/main.rs"
